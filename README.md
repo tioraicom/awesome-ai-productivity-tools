@@ -201,6 +201,7 @@ Finding the thing somebody already wrote, wherever they put it.
 Joining tools together so the handoffs stop being manual.
 
 - **[Bardeen](https://www.bardeen.ai/)** — Browser automation that scrapes, fills, and moves data between web applications on a trigger. `Freemium` `Web` `Browser Extension`
+- **[Cotton for No-code Builders](https://www.heycotton.app/for/no-code-builders)** — Show Cotton a job once on any website and it does every row, inside Airtable, Notion, Sheets and Slack. `Freemium` `Browser Extension`
 - **[IFTTT](https://ifttt.com/)** — Simple trigger-and-action automation across consumer applications and connected devices. `Freemium` `Web` `iOS` `Android`
 - **[Make](https://www.make.com/)** — Visual automation with branching and error handling, for workflows too involved for a one-liner. `Freemium` `Web` `API`
 - **[Pipedream](https://pipedream.com/)** — Workflows where any step can be code, which avoids the usual no-code ceiling. `Freemium` `Web` `API` `CLI`
