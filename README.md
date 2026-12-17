@@ -59,6 +59,7 @@ Notes, summaries, and actions from calls you were going to have anyway.
 - **[Otter.ai](https://otter.ai/)** — Live transcription with a summary and action list, and one of the longer track records here. `Freemium` `Web` `iOS` `Android` · [free vs paid](https://tiorai.com/compare/otter-ai-free-vs-paid/)
 - **[Read AI](https://www.read.ai/)** — Summarises meetings alongside engagement signals, aimed at teams reviewing how meetings go. `Freemium` `Web` `Browser Extension`
 - **[Sembly](https://www.sembly.ai/)** — Meeting notes structured into decisions, risks, and follow-ups rather than one block of prose. `Freemium` `Web` `iOS` `Android`
+- **[Spinach AI](https://www.spinach.ai/)** — Enterprise-ready AI meeting assistant that records meetings and makes them available in Claude and ChatGPT through MCP, with SSO, SCIM and SOC 2. `Freemium` `Web`
 - **[tl;dv](https://tldv.io/)** — Records calls with timestamped highlights you can clip and share without sending the whole recording. `Freemium` `Web` `Windows` `macOS` · [vs Otter.ai](https://tiorai.com/compare/otter-ai-vs-tldv/)
 
 *More: [AI meeting assistants on TiorAI](https://tiorai.com/tool-category/ai-meeting-assistant/)*
