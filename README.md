@@ -75,6 +75,7 @@ Where the things you want to find again actually live.
 - **[Notion](https://www.notion.com/)** — Documents, databases, and wikis in one workspace, with drafting and summarising built into pages. `Freemium` `Web` `Windows` `macOS` `iOS` `Android` · [vs Obsidian](https://tiorai.com/compare/notion-ai-vs-obsidian/)
 - **[Obsidian](https://obsidian.md/)** — Markdown notes in a local folder, with a plugin ecosystem that covers most workflows you can name. `Freemium` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Reflect](https://reflect.app/)** — Daily notes with backlinks and an assistant that drafts from what you already wrote. `Paid` `Web` `macOS` `iOS`
+- **[ReMynd](https://remyndai.com/)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. `Freemium` `macOS`
 - **[Tana](https://tana.inc/)** — Structured notes with supertags, so a meeting note is also a queryable record. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 
 *More: [AI note-taking tools on TiorAI](https://tiorai.com/tool-category/note-taking/)*
